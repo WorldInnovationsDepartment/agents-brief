@@ -1,0 +1,8 @@
+{
+  "session_id": "a13a5ef4-f300-43c6-89f9-b13f82b635fe",
+  "transcript_path": "/Users/me/.claude-work/projects/x/a13a5ef4.jsonl",
+  "cwd": "/Users/me/my/projects/blog",
+  "hook_event_name": "Notification",
+  "message": "Claude needs your permission to use Bash",
+  "notification_type": "permission_prompt"
+}

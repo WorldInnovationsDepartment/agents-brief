@@ -1,0 +1,10 @@
+{
+  "session_id": "01a2481a-f150-79f0-ab29-577d88d98ad3",
+  "transcript_path": "/Users/me/.codex/sessions/2026/12/05/rollout.jsonl",
+  "cwd": "/Users/me/my/projects/map",
+  "model": "gpt-6.2-sol",
+  "turn_id": "t1",
+  "hook_event_name": "Stop",
+  "stop_hook_active": false,
+  "last_assistant_message": "Should I also clear the old cache directory?"
+}

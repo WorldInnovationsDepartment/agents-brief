@@ -1,0 +1,15 @@
+{
+  "session_id": "a13a5ef4-f300-43c6-89f9-b13f82b635fe",
+  "transcript_path": "/Users/me/.claude-work/projects/-Users-me-my-projects-herdr-mods-agents-brief/a13a5ef4-f300-43c6-89f9-b13f82b635fe.jsonl",
+  "cwd": "/Users/me/my/projects/herdr-mods/agents-brief",
+  "prompt_id": "02ea10d2-5881-4ae0-a0cb-907ea427d469",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "hook_event_name": "Stop",
+  "stop_hook_active": false,
+  "last_assistant_message": "Using the Read tool, I opened `README.md` in the project root. Its first heading is:\n\n# agents-brief",
+  "background_tasks": [],
+  "session_crons": []
+}

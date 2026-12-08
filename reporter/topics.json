@@ -1,0 +1,15 @@
+{
+  "vaults": [
+    {
+      "root": "~/notes",
+      "label": "notes",
+      "rules": [
+        { "prefix": "Projects/*", "topic": "$1" },
+        { "prefix": "Journal", "topic": "Plan" },
+        { "prefix": "Plan", "topic": "Plan" }
+      ],
+      "ignore": ["Templates", "Assets", "Archive", ".obsidian"]
+    }
+  ],
+  "aliases": {}
+}

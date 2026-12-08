@@ -1,0 +1,12 @@
+{
+  "name": "agents-brief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Herdr desktop sidebar that names each agent by its task, plus a hook reporter for Claude Code, Codex and agy.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"reporter/test/*.test.mjs\"",
+    "check": "herdr-app check mod"
+  }
+}

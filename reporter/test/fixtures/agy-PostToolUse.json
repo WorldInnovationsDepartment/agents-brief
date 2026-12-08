@@ -1,0 +1,25 @@
+{
+  "artifactDirectoryPath": "/Users/me/.gemini/antigravity-cli/brain/82580173-657b-495f-aee5-d13f1cd84ad4",
+  "conversationId": "82580173-657b-495f-aee5-d13f1cd84ad4",
+  "cwd": "/Users/me/my/projects/herdr-mods/agents-brief",
+  "error": "",
+  "hookEventName": "PostToolUse",
+  "lastUserInput": "Read the file README.md and reply with its first heading only.",
+  "modelName": "gemini-4-hydrogen-medium",
+  "result": "Showing lines 1-17 of 17\n1: # agents-brief\n2: \n3: A sidebar for the [Herdr](http",
+  "rootConversationId": "82580173-657b-495f-aee5-d13f1cd84ad4",
+  "stepIdx": 2,
+  "toolCall": {
+    "args": {
+      "EndLine": 30,
+      "Path": "/Users/me/my/projects/herdr-mods/agents-brief/README.md",
+      "StartLine": 1
+    },
+    "id": "call_4477698011055865835",
+    "name": "read_file"
+  },
+  "transcriptPath": "/Users/me/.gemini/antigravity-cli/brain/82580173-657b-495f-aee5-d13f1cd84ad4/.system_generated/logs/transcript_full.jsonl",
+  "workspacePaths": [
+    "/Users/me/my/projects/herdr-mods/agents-brief"
+  ]
+}
