@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/icon.svg" width="88" alt="agents-brief"></p>
+<p align="center"><img src="assets/icon.svg" width="88" alt="herdr-agents-brief"></p>
 
-<h1 align="center">agents-brief</h1>
+<h1 align="center">herdr-agents-brief</h1>
 
 <p align="center">A sidebar for <a href="https://herdr.dev">Herdr</a> that names each AI agent by its task and shows the ones waiting for you first.<br>Works with Claude Code, Codex and agy.</p>
 
