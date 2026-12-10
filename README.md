@@ -13,7 +13,7 @@ The stock sidebar shows `my-repo · 7` for every agent. This one shows the **tas
 Requires Herdr desktop and Node 22+.
 
 ```bash
-git clone https://github.com/WorldInnovationsDepartment/agents-brief && cd agents-brief
+git clone https://github.com/WorldInnovationsDepartment/herdr-agents-brief && cd herdr-agents-brief
 ./install.sh            # sidebar + hooks for Claude Code, Codex and agy
 ./install.sh claude     # or just one agent
 ./uninstall.sh          # everything back as it was
