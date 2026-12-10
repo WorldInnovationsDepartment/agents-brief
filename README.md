@@ -4,7 +4,7 @@
 
 <p align="center">A sidebar for <a href="https://herdr.dev">Herdr</a> that names each AI agent by its task and shows the ones waiting for you first.<br>Works with Claude Code, Codex and agy.</p>
 
-<p align="center"><img src="assets/screenshot.png" width="268" alt="The agents-brief sidebar in Herdr: Needs you, Working, Done and Idle sections with task names and steps"></p>
+<p align="center"><img src="assets/window.png" alt="Herdr with the agents-brief sidebar: Needs you, Working and Idle sections, each agent named by its task and current step"></p>
 
 The stock sidebar shows `my-repo · 7` for every agent. This one shows the **task**, the **current step** and the **topic**. Agents are sorted by what they need from you, and the Dock badge counts the ones waiting. The agent's icon is the only sign of which agent runs a row.
 
